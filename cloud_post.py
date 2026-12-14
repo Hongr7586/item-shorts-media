@@ -19,6 +19,8 @@ NOTE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따�
 MEDIA = "https://github.com/Hongr7586/item-shorts-media/releases/download/{}/video.mp4"
 FB_PAGE = "1317706144752883"  # 페이스북 페이지 "이건뭐야?"
 POST_HOURS = (7, 8, 17)
+if datetime.now(timezone(timedelta(hours=9))).date().isoformat() == "2026-12-14":
+    POST_HOURS = (11, 12, 17)  # 첫날만 예외
 KST = timezone(timedelta(hours=9))
 now = datetime.now(KST)
 HOUR_OK = now.hour in POST_HOURS or "--force-hour" in sys.argv
