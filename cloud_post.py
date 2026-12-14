@@ -1,6 +1,6 @@
 """클라우드용(컴퓨터 꺼져 있어도): 이건뭐야 채널에서 공개된 영상마다
  1) 유튜브에 번호 안내 댓글 (없으면, 실행할 때마다)
- 2) 쓰레드·페이스북 페이지·인스타그램 릴스에 같은 영상 게시 — 12·13·14시(한국)에 플랫폼마다 1편씩 = 하루 3편.
+ 2) 쓰레드·페이스북 페이지·인스타그램 릴스에 같은 영상 게시 — 7·8·17시(한국)에 플랫폼마다 1편씩 = 하루 3편.
 환경 변수: YT_TOKEN_ITEM_JSON (secrets/token.json), THREADS_TOKEN (secrets/threads_token.txt),
            FB_PAGE_TOKEN (secrets/fb_tokens.json 의 page_token). 없는 플랫폼은 건너뜀.
 인스타는 페이스북 페이지에 연결된 프로페셔널 계정이 있을 때만.
@@ -18,7 +18,7 @@ PROFILE = "link.inpock.co.kr/whatisthis99"
 NOTE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 MEDIA = "https://github.com/Hongr7586/item-shorts-media/releases/download/{}/video.mp4"
 FB_PAGE = "1317706144752883"  # 페이스북 페이지 "이건뭐야?"
-POST_HOURS = (12, 13, 14)
+POST_HOURS = (7, 8, 17)
 KST = timezone(timedelta(hours=9))
 now = datetime.now(KST)
 HOUR_OK = now.hour in POST_HOURS or "--force-hour" in sys.argv
